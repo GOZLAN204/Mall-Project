@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS `mall` (
 );
 
 CREATE TABLE IF NOT EXISTS `Stores` (
-	`stare_id` int AUTO_INCREMENT NOT NULL UNIQUE,
+	`store_id` int AUTO_INCREMENT NOT NULL UNIQUE,
 	`mall_id` int NOT NULL,
 	`store_name` varchar(255) NOT NULL,
 	PRIMARY KEY (`stare_id`)
